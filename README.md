@@ -1,103 +1,114 @@
-<h1 align="center">Hello, I'm M Hayd</h1>
+# <h1 align="center">Hello, I'm M Hayd</h1>
+
 <h3 align="center">🕷️ Just your friendly neighborhood Code-Lover 🕷️</h3>
+
 <div align="center">
 
 <a href="https://itxhayd.vercel.app" target="_blank">
-
-<img src="https://img.shields.io/badge/%20Visit%20My%20Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" />
-
+<img src="https://img.shields.io/badge/Visit%20My%20Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=itxhayd&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=itxhayd&label=Profile%20views&color=0e75b6&style=flat" alt="itxhayd" /> </p>
+---
 
-- 🌱 I’m currently mastering **MERN Stack**
+## 💫 About Me
 
-- 📫Its Been **A Year** since we started
-
+- 🌱 Currently mastering **Production-Ready Web Development**
+- 🚀 Building **ProductPulse**
+- 💻 Passionate about building modern, scalable, and visually stunning web applications
+- 📫 It's been **A Year** since we started
 - ⚡ Fun fact: **I have a unique B-Day**
 
+---
 
-<h3 align="left">Languages and Tools:</h3>
+## 🛠️ Languages & Technologies
+
+### 💻 Languages
+
 <p align="left">
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a> 
-  &nbsp;
-  <a href="https://cplusplus.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  &nbsp;
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a> 
-  &nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  </a> 
-  &nbsp;
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-  &nbsp;
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
-  &nbsp;
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-&nbsp;
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-&nbsp;
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-  </a>
-&nbsp;
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-&nbsp;
-<a href="https://www.java.com/" target="_blank" rel="noreferrer">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40"/>
+<a href="https://cplusplus.com/"><img src="https://skillicons.dev/icons?i=cpp,js,ts,html,css,python,java" /></a>
+</p>
+
+### 🎨 Frontend & UI
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,figma" />
+</p>
+
+### ⚙️ Backend & Databases
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,mysql,supabase,firebase" />
+</p>
+
+### ☁️ DevOps, Cloud & Deployment
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,netlify,cloudflare,docker" />
+</p>
+
+### 🧪 Testing & Developer Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=jest,vscode" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+<a href="https://linkedin.com/in/itx-hayd">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 &nbsp;
-  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  </a>
+<a href="https://instagram.com/art.webstudio.co">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
 &nbsp;
-  <a href="https://threejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg" alt="threejs" width="40" height="40"/>
-  </a>
+<a href="https://x.com/hayd_shafqat">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
 &nbsp;
+<a href="mailto:haydshafqat2@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </p>
 
-<h3 align="left">Connect with me:</h3>
+---
+## 📊 GitHub Analytics
 
-<p align="left">
-  <a href="https://linkedin.com/in/itx-hayd" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="itx-hayd" height="30"           width="40" />
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/itx-hayd" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="itx-hayd" height="30" width="40" />
-  </a>
-  &nbsp;
-  <a href="https://x.com/hayd_shafqat" target="blank">
-    <img align="center" src="https://cdn.simpleicons.org/x/ffffff" alt="itx-hayd" height="30" width="40" />
-  </a>
-  &nbsp;
-  
+<p align="center">
+  <img width="49%"
+    src="https://github-stats-extended.vercel.app/api?username=ItxHayd&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+  />
+  <br>
+  <br>
+  <img width="49%"
+    src="https://streak-stats.demolab.com?user=ItxHayd&theme=tokyonight&hide_border=true"
+  />
+</p>
+## ☕ Support My Work
+
+<p align="center">
+<a href="https://ko-fi.com/itx_hayd">
+<img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Support me on Ko-fi" />
+</a>
 </p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://ko-fi.com/itx_hayd"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="itx_hayd" /></a></p><br><br><br>
+<br>
 
 <h3 align="center">"The soul becomes dyed with the color of its thoughts.”</h3>
 
+<p align="center">
+<i>— Marcus Aurelius</i>
+</p>
 
-
-
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=100&section=footer" />
+</p>
